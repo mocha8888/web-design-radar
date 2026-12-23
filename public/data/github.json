@@ -1,0 +1,485 @@
+{
+  "isSample": false,
+  "lastUpdated": "2026-12-23T12:18:14.093Z",
+  "sources": {
+    "Web Design Repos": {
+      "status": "ok",
+      "count": 14,
+      "updatedAt": "2026-12-23T12:18:14.093Z"
+    },
+    "AI Agent Skills": {
+      "status": "ok",
+      "count": 11,
+      "updatedAt": "2026-12-23T12:18:14.093Z"
+    }
+  },
+  "items": [
+    {
+      "id": "gh-1197515131",
+      "fullName": "VoltAgent/awesome-design-md",
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "category": "web-design",
+      "stars": 144697,
+      "updatedAt": "2026-12-21T15:13:32Z",
+      "license": "MIT",
+      "language": "",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page"
+      ]
+    },
+    {
+      "id": "gh-1162099055",
+      "fullName": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "category": "web-design",
+      "stars": 132684,
+      "updatedAt": "2026-12-23T12:09:49Z",
+      "license": "MIT",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor"
+      ]
+    },
+    {
+      "id": "gh-23083156",
+      "fullName": "mui/material-ui",
+      "url": "https://github.com/mui/material-ui",
+      "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "category": "web-design",
+      "stars": 99552,
+      "updatedAt": "2026-12-23T11:15:12Z",
+      "license": "MIT",
+      "language": "JavaScript",
+      "topics": [
+        "design-system",
+        "material-design",
+        "material-ui",
+        "react",
+        "react-components"
+      ]
+    },
+    {
+      "id": "gh-316836816",
+      "fullName": "saadeghi/daisyui",
+      "url": "https://github.com/saadeghi/daisyui",
+      "description": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+      "category": "web-design",
+      "stars": 43241,
+      "updatedAt": "2026-12-10T20:23:00Z",
+      "license": "MIT",
+      "language": "JavaScript",
+      "topics": [
+        "component",
+        "component-library",
+        "components",
+        "css",
+        "css-components",
+        "css-framework"
+      ]
+    },
+    {
+      "id": "gh-202890778",
+      "fullName": "chakra-ui/chakra-ui",
+      "url": "https://github.com/chakra-ui/chakra-ui",
+      "description": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+      "category": "web-design",
+      "stars": 40831,
+      "updatedAt": "2026-12-22T06:09:08Z",
+      "license": "MIT",
+      "language": "TypeScript",
+      "topics": [
+        "a11y",
+        "accessible",
+        "ark-ui",
+        "chakra-ui",
+        "component",
+        "css-in-js"
+      ]
+    },
+    {
+      "id": "gh-172521926",
+      "fullName": "pmndrs/react-three-fiber",
+      "url": "https://github.com/pmndrs/react-three-fiber",
+      "description": "🇨🇭 A React renderer for Three.js",
+      "category": "web-design",
+      "stars": 34600,
+      "updatedAt": "2026-12-08T15:33:10Z",
+      "license": "MIT",
+      "language": "TypeScript",
+      "topics": [
+        "3d",
+        "animation",
+        "fiber",
+        "react",
+        "renderer",
+        "threejs"
+      ]
+    },
+    {
+      "id": "gh-1389011744",
+      "fullName": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "category": "web-design",
+      "stars": 32354,
+      "updatedAt": "2026-11-26T09:48:06Z",
+      "license": "Other",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "ai-short-film",
+        "ai-video",
+        "animation",
+        "canvas"
+      ]
+    },
+    {
+      "id": "gh-820087727",
+      "fullName": "onlook-dev/onlook",
+      "url": "https://github.com/onlook-dev/onlook",
+      "description": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recommended #1 Developer tool for Designers and Visual Engineers to design with Real Code.",
+      "category": "web-design",
+      "stars": 28534,
+      "updatedAt": "2026-12-23T12:12:31Z",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "astryx",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design"
+      ]
+    },
+    {
+      "id": "gh-1077819522",
+      "fullName": "pascalorg/editor",
+      "url": "https://github.com/pascalorg/editor",
+      "description": "Open-source 3D architecture software for AECO, scan-to-BIM. Agent-friendly, browser-first, MCP, CLI.",
+      "category": "web-design",
+      "stars": 26778,
+      "updatedAt": "2026-12-21T16:55:33Z",
+      "license": "MIT",
+      "language": "TypeScript",
+      "topics": [
+        "3d",
+        "3d-scanning",
+        "aec",
+        "agent-skills",
+        "ai-agents",
+        "bim"
+      ]
+    },
+    {
+      "id": "gh-1301140808",
+      "fullName": "img2threejs/img2threejs",
+      "url": "https://github.com/img2threejs/img2threejs",
+      "description": "Rebuild the object in a reference image as a code-only, procedural, quality-gated, animation-ready Three.js model. Token-efficient image-to-3D.",
+      "category": "web-design",
+      "stars": 23595,
+      "updatedAt": "2026-12-23T02:30:21Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "topics": [
+        "3d",
+        "ai-agents",
+        "claude-code",
+        "computer-graphics",
+        "generative",
+        "image-to-3d"
+      ]
+    },
+    {
+      "id": "gh-1390273274",
+      "fullName": "yihui-dev/awesome-opus5-5-videos",
+      "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "description": "A growing collection of viral videos made with Claude Opus 5.5 and the prompts behind them. Watch each original next to a live remake on Skillry. Updated regularly.",
+      "category": "web-design",
+      "stars": 18105,
+      "updatedAt": "2026-12-22T16:11:33Z",
+      "license": "MIT",
+      "language": "",
+      "topics": [
+        "ai-video",
+        "awesome",
+        "awesome-list",
+        "claude",
+        "claude-opus",
+        "creative-coding"
+      ]
+    },
+    {
+      "id": "gh-1278883735",
+      "fullName": "gamedev-skills/awesome-gamedev-agent-skills",
+      "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+      "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
+      "category": "web-design",
+      "stars": 17530,
+      "updatedAt": "2026-12-20T21:23:22Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "awesome-list",
+        "bevy",
+        "claude-code",
+        "codex",
+        "cursor"
+      ]
+    },
+    {
+      "id": "gh-82095231",
+      "fullName": "stenciljs/core",
+      "url": "https://github.com/stenciljs/core",
+      "description": "A toolchain for building scalable, enterprise-ready component systems on top of TypeScript and Web Component standards. Stencil components can be distributed natively to React, Angular, Vue, (+ more) and traditional web applications from a single, framework-agnostic codebase.",
+      "category": "web-design",
+      "stars": 13167,
+      "updatedAt": "2026-12-23T10:46:36Z",
+      "license": "Other",
+      "language": "TypeScript",
+      "topics": [
+        "custom-element",
+        "design-system",
+        "ionic",
+        "ssg",
+        "ssr",
+        "static-site-generator"
+      ]
+    },
+    {
+      "id": "gh-32551735",
+      "fullName": "primer/css",
+      "url": "https://github.com/primer/css",
+      "description": "Primer is GitHub's design system. This is the CSS implementation",
+      "category": "web-design",
+      "stars": 13069,
+      "updatedAt": "2026-12-23T02:50:55Z",
+      "license": "MIT",
+      "language": "SCSS",
+      "topics": [
+        "css",
+        "design-system",
+        "design-systems",
+        "framework",
+        "meta",
+        "primer"
+      ]
+    },
+    {
+      "id": "gh-1209966933",
+      "fullName": "morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "category": "ai-skills",
+      "stars": 508446,
+      "updatedAt": "2026-12-23T12:17:51Z",
+      "license": "MIT",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "android",
+        "claude-code",
+        "cli",
+        "cpp"
+      ]
+    },
+    {
+      "id": "gh-1266797999",
+      "fullName": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "category": "ai-skills",
+      "stars": 218589,
+      "updatedAt": "2026-12-14T17:44:57Z",
+      "license": "MIT",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules"
+      ]
+    },
+    {
+      "id": "gh-1061953414",
+      "fullName": "anthropics/skills",
+      "url": "https://github.com/anthropics/skills",
+      "description": "Public repository for Agent Skills",
+      "category": "ai-skills",
+      "stars": 211129,
+      "updatedAt": "2026-12-22T19:50:01Z",
+      "license": "Unspecified",
+      "language": "Python",
+      "topics": [
+        "agent-skills"
+      ]
+    },
+    {
+      "id": "gh-1179264259",
+      "fullName": "garrytan/gstack",
+      "url": "https://github.com/garrytan/gstack",
+      "description": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
+      "category": "ai-skills",
+      "stars": 145495,
+      "updatedAt": "2026-12-23T12:11:28Z",
+      "license": "MIT",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "code-review",
+        "codex"
+      ]
+    },
+    {
+      "id": "gh-1097346685",
+      "fullName": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "category": "ai-skills",
+      "stars": 129974,
+      "updatedAt": "2026-12-23T12:11:17Z",
+      "license": "Apache-2.0",
+      "language": "Rust",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ]
+    },
+    {
+      "id": "gh-1158722119",
+      "fullName": "addyosmani/agent-skills",
+      "url": "https://github.com/addyosmani/agent-skills",
+      "description": "Production-grade engineering skills for AI coding agents.",
+      "category": "ai-skills",
+      "stars": 126387,
+      "updatedAt": "2026-12-22T22:03:09Z",
+      "license": "MIT",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ]
+    },
+    {
+      "id": "gh-1170821064",
+      "fullName": "paperclipai/paperclip",
+      "url": "https://github.com/paperclipai/paperclip",
+      "description": "The open-source app everyone uses to manage agents at work",
+      "category": "ai-skills",
+      "stars": 123870,
+      "updatedAt": "2026-12-23T12:12:37Z",
+      "license": "MIT",
+      "language": "TypeScript",
+      "topics": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering"
+      ]
+    },
+    {
+      "id": "gh-1211139949",
+      "fullName": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "category": "ai-skills",
+      "stars": 113559,
+      "updatedAt": "2026-12-23T06:45:25Z",
+      "license": "Apache-2.0",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis"
+      ]
+    },
+    {
+      "id": "gh-1223170290",
+      "fullName": "nexu-io/open-design",
+      "url": "https://github.com/nexu-io/open-design",
+      "description": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.",
+      "category": "ai-skills",
+      "stars": 113189,
+      "updatedAt": "2026-12-23T11:52:28Z",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design"
+      ]
+    },
+    {
+      "id": "gh-1177402105",
+      "fullName": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+      "category": "ai-skills",
+      "stars": 112561,
+      "updatedAt": "2026-12-23T12:12:36Z",
+      "license": "Apache-2.0",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation"
+      ]
+    },
+    {
+      "id": "gh-1201476594",
+      "fullName": "career-ops-hq/career-ops",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.",
+      "category": "ai-skills",
+      "stars": 90198,
+      "updatedAt": "2026-12-23T11:23:54Z",
+      "license": "MIT",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career-ops",
+        "claude-code"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-page: #faf9f6;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f3f1ec;
+  --border-color: #e5e2db;
+  --border-strong: #d4d0c7;
+  --text-primary: #18181b;
+  --text-secondary: #4a4a52;
+  --text-muted: #75757e;
+  --accent: #c84b31;
+  --accent-soft: #faeae6;
+  --accent-text: #a63821;
+}
+
+.dark {
+  --bg-page: #0e1014;
+  --bg-surface: #151820;
+  --bg-subtle: #1d212b;
+  --border-color: #272c38;
+  --border-strong: #373e4f;
+  --text-primary: #f4f4f5;
+  --text-secondary: #b4b8c4;
+  --text-muted: #828796;
+  --accent: #eb6d4f;
+  --accent-soft: rgba(235, 109, 79, 0.14);
+  --accent-text: #f38c73;
+}
+
+html {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+  font-family:
+    "Inter", -apple-system, BlinkMacSystemFont, "PingFang SC",
+    "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+.font-editorial {
+  font-family:
+    "Georgia", "Iowan Old Style", "Songti SC", "STSong", "Noto Serif SC", serif;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+  transition: border-color 150ms ease, box-shadow 150ms ease, transform 150ms ease;
+}
+
+.surface-card:hover {
+  border-color: var(--border-strong);
+}
+
+/* Custom thin scrollbars for horizontal tab bar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Respect user motion preferences strictly */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Design Language Pure CSS Demo helpers */
+.demo-glass-bg {
+  background:
+    radial-gradient(circle at 20% 25%, #6366f1 0%, transparent 55%),
+    radial-gradient(circle at 82% 75%, #ec4899 0%, transparent 55%),
+    radial-gradient(circle at 60% 20%, #06b6d4 0%, transparent 50%),
+    #0f172a;
+}
+
+.demo-glass-card {
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.25);
+}
+
+.demo-brutal-box {
+  border: 2px solid #111111;
+  box-shadow: 4px 4px 0 #111111;
+}
+
+.demo-aurora-bg {
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 0%, rgba(99, 102, 241, 0.38), transparent 70%),
+    radial-gradient(ellipse 60% 50% at 85% 95%, rgba(236, 72, 153, 0.22), transparent 65%),
+    #090b10;
+}

@@ -1,0 +1,424 @@
+{
+  "isSample": false,
+  "lastUpdated": "2026-12-23T12:18:11.495Z",
+  "sources": {
+    "Smashing Magazine": {
+      "status": "ok",
+      "count": 8,
+      "updatedAt": "2026-12-23T12:18:11.495Z"
+    },
+    "CSS-Tricks": {
+      "status": "ok",
+      "count": 8,
+      "updatedAt": "2026-12-23T12:18:11.495Z"
+    },
+    "Codrops": {
+      "status": "ok",
+      "count": 8,
+      "updatedAt": "2026-12-23T12:18:11.495Z"
+    },
+    "web.dev": {
+      "status": "ok",
+      "count": 8,
+      "updatedAt": "2026-12-23T12:18:11.495Z"
+    }
+  },
+  "items": [
+    {
+      "id": "news-1lmzpc7",
+      "title": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/22/the-spark/",
+      "publishedAt": "2026-12-22T16:20:18.000Z",
+      "summary": "Rebuilding The Monolith's composable particle system with WebGPU compute and TSL, and what a full interactive short needed from it.",
+      "tags": [
+        "Articles",
+        "case study",
+        "React Three Fiber"
+      ]
+    },
+    {
+      "id": "news-1ig3txt",
+      "title": "What’s !important Newsletter #24",
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/newsletter/whats-important-24/",
+      "publishedAt": "2026-12-22T15:29:10.000Z",
+      "summary": "This is it — the last issue of the year! Honestly, I’m surprised at the amount of CSS content out there at this time of year. Like the last issue, this one is absolutely packed. What a great way to close out 2026! Wha…",
+      "tags": [
+        "CSS",
+        "Frontend"
+      ]
+    },
+    {
+      "id": "news-t6dw5i",
+      "title": "Designing AI Recommendations Users Can Own",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
+      "publishedAt": "2026-12-22T13:00:00.000Z",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitio…",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
+    {
+      "id": "news-3356r0",
+      "title": "Designing for Memory: 197 Historias Ilustradas, from Book to Web",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/",
+      "publishedAt": "2026-12-21T15:49:08.000Z",
+      "summary": "Turning a book about the lives of Uruguay’s forcibly disappeared into a digital experience for new generations.",
+      "tags": [
+        "Articles",
+        "case study",
+        "GSAP"
+      ]
+    },
+    {
+      "id": "news-1mj4mue",
+      "title": "Technology as Emotion: Building the Emotion Agency Website as a Single World",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+      "publishedAt": "2026-12-18T14:03:05.000Z",
+      "summary": "Turning a studio website into a single WebGL world, where every page is a place you travel to.",
+      "tags": [
+        "Articles",
+        "case study",
+        "GSAP"
+      ]
+    },
+    {
+      "id": "news-vurmna",
+      "title": "Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/",
+      "publishedAt": "2026-12-17T15:45:48.000Z",
+      "summary": "How a signage-inspired variable font came together, from hand-drawn key letters and design tokens to a working font file.",
+      "tags": [
+        "Articles",
+        "AI Agents",
+        "mcp"
+      ]
+    },
+    {
+      "id": "news-1g9upez",
+      "title": "New on the Creative Web: Browser Games, Design References and Text That Catches Fire",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/17/new-on-the-creative-web-1/",
+      "publishedAt": "2026-12-17T14:15:11.000Z",
+      "summary": "Our picks from the newest Discover entries, from text selections that catch fire to a design system for AI products.",
+      "tags": [
+        "Articles",
+        "inspiration",
+        "resources"
+      ]
+    },
+    {
+      "id": "news-t3zdud",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "summary": "As vibe coding speeds up development, accessibility debt can quickly pile up. Learn why AI tools reproduce inaccessible design patterns, what automated testing can and can’t detect, and how to build accessibility into…",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
+    {
+      "id": "news-1wl199x",
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "publishedAt": "2026-12-16T15:12:41.000Z",
+      "summary": "A choose-your-own story that's as personal — or technical — as you want. Remixable Scrollytelling With Animation Timelines originally handwritten and published with love on CSS-Tricks . You should really get the newsl…",
+      "tags": [
+        "Articles",
+        "Scroll Driven Animation",
+        "scroll-timeline"
+      ]
+    },
+    {
+      "id": "news-rt37bf",
+      "title": "Building a 3D Chess Game with Animated Characters in Three.js and WebGPU",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
+      "publishedAt": "2026-12-16T13:04:56.000Z",
+      "summary": "How Little Kingdom Chess was built with Three.js and WebGPU, from toon outlines and trampled grass to animated captures and a chess AI.",
+      "tags": [
+        "Tutorials",
+        "game",
+        "Meshy"
+      ]
+    },
+    {
+      "id": "news-b3yies",
+      "title": "A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/15/orchestrated/",
+      "publishedAt": "2026-12-15T15:20:58.000Z",
+      "summary": "A synth, a GSAP timeline editor and a case CMS, built with AI to tune every detail of the Orchestrated portfolio.",
+      "tags": [
+        "Articles",
+        "AI",
+        "case study"
+      ]
+    },
+    {
+      "id": "news-1l0lu3x",
+      "title": "frame-sizing",
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "publishedAt": "2026-12-15T14:50:05.000Z",
+      "summary": "The frame-sizing CSS property makes the horizontal or vertical size of an frame-sizing originally handwritten and published with love on CSS-Tricks . You should really get the newsletter as well.",
+      "tags": [
+        "CSS",
+        "Frontend"
+      ]
+    },
+    {
+      "id": "news-p7dp9r",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "summary": "A mobile app can behave differently depending on the device, OS version, or network conditions. Here are the most common mobile app debugging challenges, along with best practices and tools for finding and fixing bugs…",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
+    {
+      "id": "news-155towa",
+      "title": "Clarifying random() Cache",
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "summary": "\"Cache\" is a loaded dev term and we have to put on a different mental hat to unpack what it means in the context of randomly-returned values in CSS, as opposed to say, serving a cached stylesheet. Clarifying random()…",
+      "tags": [
+        "Articles",
+        "CSS functions",
+        "random"
+      ]
+    },
+    {
+      "id": "news-1rji804",
+      "title": "If You Speak Design: Adam Perlis on Building Alone, Listening First and the Designer’s Advantage",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/",
+      "publishedAt": "2026-12-14T14:14:54.000Z",
+      "summary": "Academy UX founder Adam Perlis on why designers are best placed to build now, design systems before screens, and listening first.",
+      "tags": [
+        "Articles",
+        "AI",
+        "inspiration"
+      ]
+    },
+    {
+      "id": "news-1l170d7",
+      "title": "New to the web platform in November",
+      "source": "web.dev",
+      "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during November 2026.",
+      "tags": [
+        "Web Platform",
+        "Performance"
+      ]
+    },
+    {
+      "id": "news-1y10zhz",
+      "title": "Styling <audio> and <video> with CSS",
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/styling-audio-video-css/",
+      "publishedAt": "2026-12-11T14:41:32.000Z",
+      "summary": "We style our images with CSS, obviously. But what about styling videos? Or audio? Declan Chidlow dives into the tricky terrain that is styling audio and video in CSS. Styling and with CSS originally handwritten and pu…",
+      "tags": [
+        "Articles",
+        "audio",
+        "html elements"
+      ]
+    },
+    {
+      "id": "news-1vsuudb",
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "summary": "UI design keeps evolving, and each new trend changes how interfaces look, feel, and behave. From skeuomorphism and flat design to neumorphism, glassmorphism, and Apple’s Liquid Glass, explore where different styles wo…",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
+    {
+      "id": "news-1cp8w4r",
+      "title": "::highlight()",
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "publishedAt": "2026-12-10T15:11:28.000Z",
+      "summary": "The ::highlight() pseudo-element applies custom highlighting styles to specific text or text fragments on the page. ::highlight() originally handwritten and published with love on CSS-Tricks . You should really get th…",
+      "tags": [
+        "custom highlight api",
+        "highlight"
+      ]
+    },
+    {
+      "id": "news-1nnvfi",
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "publishedAt": "2026-12-09T15:05:36.000Z",
+      "summary": "A few modern CSS rules — or at least modern ways of using existing ones — I have found that make my CSS cleaner and more concise in 2026 than previous approaches I’ve relied on in the past. 7 CSS Features I Use For Wr…",
+      "tags": [
+        "Articles",
+        "css properties",
+        "syntax"
+      ]
+    },
+    {
+      "id": "news-1yzj08m",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "summary": "Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. Pre-order the print edition or…",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
+    {
+      "id": "news-1ig3twy",
+      "title": "What’s !important Newsletter #23",
+      "source": "CSS-Tricks",
+      "url": "https://css-tricks.com/newsletter/whats-important-23/",
+      "publishedAt": "2026-12-08T14:45:43.000Z",
+      "summary": "Here’s Kevin Powell saying something positive about vibe coding as a pathway to learning how to code, which is nice given how divisive AI is, especially in our industry. It’s also nice to see that vibe coding doesn’t…",
+      "tags": [
+        "CSS",
+        "Frontend"
+      ]
+    },
+    {
+      "id": "news-1pfogw1",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
+    {
+      "id": "news-1eqiwow",
+      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
+      "publishedAt": "2026-12-01T10:00:00.000Z",
+      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
+    {
+      "id": "news-zm5e8e",
+      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
+    {
+      "id": "news-1iwcbi4",
+      "title": "New to the web platform in October",
+      "source": "web.dev",
+      "url": "https://web.dev/blog/web-platform-10-2026?hl=en",
+      "publishedAt": "2026-11-02T08:00:00.000Z",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during October 2026.",
+      "tags": [
+        "Web Platform",
+        "Performance"
+      ]
+    },
+    {
+      "id": "news-1pkrcf6",
+      "title": "Experimental soft navigation metrics now available in CrUX",
+      "source": "web.dev",
+      "url": "https://web.dev/blog/crux-experimental-soft-navs?hl=en",
+      "publishedAt": "2026-10-13T07:00:00.000Z",
+      "summary": "Learn about the new experimental soft navigation metrics in CrUX and how they will impact your Core Web Vital metrics.",
+      "tags": [
+        "Web Platform",
+        "Performance"
+      ]
+    },
+    {
+      "id": "news-7xl4ia",
+      "title": "New to the web platform in September",
+      "source": "web.dev",
+      "url": "https://web.dev/blog/web-platform-09-2026?hl=en",
+      "publishedAt": "2026-10-02T07:00:00.000Z",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during September 2026.",
+      "tags": [
+        "Web Platform",
+        "Performance"
+      ]
+    },
+    {
+      "id": "news-isqive",
+      "title": "August 2026 Baseline monthly digest",
+      "source": "web.dev",
+      "url": "https://web.dev/blog/baseline-digest-aug-2026?hl=en",
+      "publishedAt": "2026-09-28T07:00:00.000Z",
+      "summary": "Read about various happenings with Baseline during August 2026.",
+      "tags": [
+        "Web Platform",
+        "Performance"
+      ]
+    },
+    {
+      "id": "news-1ysbkxa",
+      "title": "Find features to support for Interop 2027 with your coding agent",
+      "source": "web.dev",
+      "url": "https://web.dev/blog/coding-agents-interop-proposals?hl=en",
+      "publishedAt": "2026-09-18T07:00:00.000Z",
+      "summary": "Learn how you can use your coding agent to find Interop 2027 proposals to upvote, or find features to propose.",
+      "tags": [
+        "Web Platform",
+        "Performance"
+      ]
+    },
+    {
+      "id": "news-1305e1g",
+      "title": "Submit your proposals for Interop 2027",
+      "source": "web.dev",
+      "url": "https://web.dev/blog/interop-2027-proposals?hl=en",
+      "publishedAt": "2026-09-03T07:00:00.000Z",
+      "summary": "It's time to let us know which web platform features should be part of Interop 2027.",
+      "tags": [
+        "Web Platform",
+        "Performance"
+      ]
+    },
+    {
+      "id": "news-5sqfn7",
+      "title": "New to the web platform in August",
+      "source": "web.dev",
+      "url": "https://web.dev/blog/web-platform-08-2026?hl=en",
+      "publishedAt": "2026-08-28T07:00:00.000Z",
+      "summary": "Discover some of the interesting features that have landed in stable and beta web browsers during August 2026.",
+      "tags": [
+        "Web Platform",
+        "Performance"
+      ]
+    }
+  ]
+}
