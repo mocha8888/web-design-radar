@@ -1,26 +1,26 @@
 {
   "isSample": false,
-  "lastUpdated": "2026-12-23T12:18:11.495Z",
+  "lastUpdated": "2026-12-23T12:31:26.828Z",
   "sources": {
     "Smashing Magazine": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-23T12:18:11.495Z"
+      "updatedAt": "2026-12-23T12:31:26.828Z"
     },
     "CSS-Tricks": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-23T12:18:11.495Z"
+      "updatedAt": "2026-12-23T12:31:26.828Z"
     },
     "Codrops": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-23T12:18:11.495Z"
+      "updatedAt": "2026-12-23T12:31:26.828Z"
     },
     "web.dev": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-23T12:18:11.495Z"
+      "updatedAt": "2026-12-23T12:31:26.828Z"
     }
   },
   "items": [
