@@ -1,29 +1,55 @@
 {
   "isSample": false,
-  "lastUpdated": "2026-12-23T12:31:26.828Z",
+  "lastUpdated": "2026-12-24T05:50:09.299Z",
   "sources": {
     "Smashing Magazine": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-23T12:31:26.828Z"
+      "updatedAt": "2026-12-24T05:50:09.299Z"
     },
     "CSS-Tricks": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-23T12:31:26.828Z"
+      "updatedAt": "2026-12-24T05:50:09.299Z"
     },
     "Codrops": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-23T12:31:26.828Z"
+      "updatedAt": "2026-12-24T05:50:09.299Z"
     },
     "web.dev": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-23T12:31:26.828Z"
+      "updatedAt": "2026-12-24T05:50:09.299Z"
     }
   },
   "items": [
+    {
+      "id": "news-9k1s27",
+      "title": "New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/",
+      "publishedAt": "2026-12-23T17:07:20.000Z",
+      "summary": "Our picks from the newest Discover entries, from webcam kitesurfing to a font that highlights code.",
+      "tags": [
+        "Articles",
+        "inspiration",
+        "resources"
+      ]
+    },
+    {
+      "id": "news-6thpqg",
+      "title": "From Blender to the Browser: The Paper, Ribbons and 3D Behind Clipo’s Homepage",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/23/clipo/",
+      "publishedAt": "2026-12-23T14:45:45.000Z",
+      "summary": "How scenes designed with Geometry Nodes in Blender become small JSON recipes, rebuilt in Three.js on one shared canvas.",
+      "tags": [
+        "Articles",
+        "blender",
+        "case study"
+      ]
+    },
     {
       "id": "news-1lmzpc7",
       "title": "Building The Spark: A Composable Particle System, Rebuilt for WebGPU",
@@ -152,19 +178,6 @@
       ]
     },
     {
-      "id": "news-b3yies",
-      "title": "A Synth, a Timeline Editor and a CMS for One: The Custom Tools Behind Orchestrated",
-      "source": "Codrops",
-      "url": "https://tympanus.net/codrops/2026/12/15/orchestrated/",
-      "publishedAt": "2026-12-15T15:20:58.000Z",
-      "summary": "A synth, a GSAP timeline editor and a case CMS, built with AI to tune every detail of the Orchestrated portfolio.",
-      "tags": [
-        "Articles",
-        "AI",
-        "case study"
-      ]
-    },
-    {
       "id": "news-1l0lu3x",
       "title": "frame-sizing",
       "source": "CSS-Tricks",
@@ -199,19 +212,6 @@
         "Articles",
         "CSS functions",
         "random"
-      ]
-    },
-    {
-      "id": "news-1rji804",
-      "title": "If You Speak Design: Adam Perlis on Building Alone, Listening First and the Designer’s Advantage",
-      "source": "Codrops",
-      "url": "https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/",
-      "publishedAt": "2026-12-14T14:14:54.000Z",
-      "summary": "Academy UX founder Adam Perlis on why designers are best placed to build now, design systems before screens, and listening first.",
-      "tags": [
-        "Articles",
-        "AI",
-        "inspiration"
       ]
     },
     {
