@@ -1,29 +1,42 @@
 {
   "isSample": false,
-  "lastUpdated": "2026-12-28T05:56:07.867Z",
+  "lastUpdated": "2026-12-29T06:54:29.460Z",
   "sources": {
     "Smashing Magazine": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-28T05:56:07.867Z"
+      "updatedAt": "2026-12-29T06:54:29.460Z"
     },
     "CSS-Tricks": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-28T05:56:07.867Z"
+      "updatedAt": "2026-12-29T06:54:29.460Z"
     },
     "Codrops": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-28T05:56:07.867Z"
+      "updatedAt": "2026-12-29T06:54:29.460Z"
     },
     "web.dev": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-28T05:56:07.867Z"
+      "updatedAt": "2026-12-29T06:54:29.460Z"
     }
   },
   "items": [
+    {
+      "id": "news-1oo6wb4",
+      "title": "Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It",
+      "source": "Codrops",
+      "url": "https://tympanus.net/codrops/2026/12/28/ffmpeg-history/",
+      "publishedAt": "2026-12-28T13:23:58.000Z",
+      "summary": "How a project started by Fabrice Bellard in 2000 became a cornerstone of digital media, and the people and community behind it.",
+      "tags": [
+        "Articles",
+        "AI",
+        "video"
+      ]
+    },
     {
       "id": "news-9k1s27",
       "title": "New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code",
@@ -162,19 +175,6 @@
         "Articles",
         "Scroll Driven Animation",
         "scroll-timeline"
-      ]
-    },
-    {
-      "id": "news-rt37bf",
-      "title": "Building a 3D Chess Game with Animated Characters in Three.js and WebGPU",
-      "source": "Codrops",
-      "url": "https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
-      "publishedAt": "2026-12-16T13:04:56.000Z",
-      "summary": "How Little Kingdom Chess was built with Three.js and WebGPU, from toon outlines and trampled grass to animated captures and a chess AI.",
-      "tags": [
-        "Tutorials",
-        "game",
-        "Meshy"
       ]
     },
     {
