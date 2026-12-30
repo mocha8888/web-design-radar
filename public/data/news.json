@@ -1,29 +1,41 @@
 {
   "isSample": false,
-  "lastUpdated": "2026-12-29T06:54:29.460Z",
+  "lastUpdated": "2026-12-30T05:57:48.099Z",
   "sources": {
     "Smashing Magazine": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-29T06:54:29.460Z"
+      "updatedAt": "2026-12-30T05:57:48.099Z"
     },
     "CSS-Tricks": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-29T06:54:29.460Z"
+      "updatedAt": "2026-12-30T05:57:48.099Z"
     },
     "Codrops": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-29T06:54:29.460Z"
+      "updatedAt": "2026-12-30T05:57:48.099Z"
     },
     "web.dev": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2026-12-29T06:54:29.460Z"
+      "updatedAt": "2026-12-30T05:57:48.099Z"
     }
   },
   "items": [
+    {
+      "id": "news-4hdv14",
+      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "summary": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibi…",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
     {
       "id": "news-1oo6wb4",
       "title": "Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It",
@@ -319,18 +331,6 @@
       "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
       "publishedAt": "2026-12-01T10:00:00.000Z",
       "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
-      "tags": [
-        "Frontend",
-        "Design"
-      ]
-    },
-    {
-      "id": "news-zm5e8e",
-      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
-      "source": "Smashing Magazine",
-      "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
-      "publishedAt": "2026-11-30T10:00:00.000Z",
-      "summary": "With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest collection has got you covered. Enjoy!",
       "tags": [
         "Frontend",
         "Design"
