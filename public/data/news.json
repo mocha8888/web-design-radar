@@ -1,29 +1,42 @@
 {
   "isSample": false,
-  "lastUpdated": "2027-01-01T06:29:26.073Z",
+  "lastUpdated": "2027-01-02T05:50:58.336Z",
   "sources": {
     "Smashing Magazine": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2027-01-01T06:29:26.073Z"
+      "updatedAt": "2027-01-02T05:50:58.336Z"
     },
     "CSS-Tricks": {
-      "status": "ok",
+      "status": "fallback",
       "count": 8,
-      "updatedAt": "2027-01-01T06:29:26.073Z"
+      "updatedAt": "2027-01-01T06:29:26.073Z",
+      "error": "HTTP 415 (https://css-tricks.com/feed/)"
     },
     "Codrops": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2027-01-01T06:29:26.073Z"
+      "updatedAt": "2027-01-02T05:50:58.336Z"
     },
     "web.dev": {
       "status": "ok",
       "count": 8,
-      "updatedAt": "2027-01-01T06:29:26.073Z"
+      "updatedAt": "2027-01-02T05:50:58.336Z"
     }
   },
   "items": [
+    {
+      "id": "news-1a7z8g1",
+      "title": "New Year, New Horizons (January 2027 Wallpapers Edition)",
+      "source": "Smashing Magazine",
+      "url": "https://smashingmagazine.com/2026/12/desktop-wallpaper-calendars-january-2027/",
+      "publishedAt": "2026-12-31T09:00:00.000Z",
+      "summary": "Whether 2027 has already begun as you’re reading this or you’re still waiting for the big countdown to start, how about some new wallpapers to get your desktop ready for the new year? We’ve got you covered.",
+      "tags": [
+        "Frontend",
+        "Design"
+      ]
+    },
     {
       "id": "news-xnp0pe",
       "title": "New on the Creative Web: Blender to the Web, a Motion-First Astro Starter and a Font That Highlights Code",
@@ -319,18 +332,6 @@
       "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
       "publishedAt": "2026-12-08T10:00:00.000Z",
       "summary": "What happens when AI agents read your design system documentation? Drawing on around 1,000 agent runs, Luke Murphy shows what agents do with your docs, where they fall over, and what you can change on the page.",
-      "tags": [
-        "Frontend",
-        "Design"
-      ]
-    },
-    {
-      "id": "news-1eqiwow",
-      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-      "source": "Smashing Magazine",
-      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "summary": "A practical cross-browser testing checklist covers what to test, how to automate those checks, and what teams have learned from running them on every release.",
       "tags": [
         "Frontend",
         "Design"
